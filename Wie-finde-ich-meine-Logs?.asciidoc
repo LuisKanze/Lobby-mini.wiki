@@ -1,0 +1,9 @@
+# Wie finde ich meine Logs?
+
+`1. Gehe in dein Server Ordner`
+
+`2. Suche nach den Ordner Logs`
+
+`3. In diesem Ordner sind alle deine Logs (auch gesagt die ganzen Nachrichten die in der Konsole ausgegeben werden)`
+
+`4. Schaue jetzt nach der Datei namens **latest.log**`
